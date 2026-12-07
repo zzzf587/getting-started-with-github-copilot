@@ -32,8 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `;
 
         const participantsList = document.createElement("ul");
-        participantsList.style.listStyle = "none";
-        participantsList.style.paddingLeft = "0";
+        participantsList.className = "participants-list";
 
         if (details.participants.length) {
           details.participants.forEach((participant) => {
